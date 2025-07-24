@@ -3,6 +3,8 @@
 
 ## usage
 
+These pull requests and issues are referenced from the upstream origin for the purpose of aiding my forked repo in the development of the `feature/PT-D410` branch. 
+
 ## reference issues
 
 - [Issue: 38](https://github.com/philpem/printer-driver-ptouch/issues/38)
