@@ -15,7 +15,7 @@ These pull requests and issues are referenced from the upstream origin for the p
 
 - [Add support for PT-P710BT #18](https://github.com/philpem/printer-driver-ptouch/commit/c3724f8ff7bb3b6396fef7a74f58a10318d398c4)
 
-- [Pull Request: 23](https://github.com/philpem/printer-driver-ptouch/pull/23)
+- [Pull Request #23](https://github.com/philpem/printer-driver-ptouch/pull/23)
 
 - [D460BT support #23](https://github.com/philpem/printer-driver-ptouch/pull/23)
 
